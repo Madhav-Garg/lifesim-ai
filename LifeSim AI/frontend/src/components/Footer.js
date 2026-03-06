@@ -1,0 +1,4 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export function Footer() {
+    return (_jsx("footer", { className: "border-t border-white/5 bg-slate-950/80", children: _jsxs("div", { className: "max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-slate-400", children: [_jsxs("div", { children: [_jsx("p", { className: "text-white font-semibold", children: "LifeSim AI" }), _jsx("p", { children: "Predictive health simulation platform" })] }), _jsx("div", { className: "max-w-xl text-xs text-slate-400 leading-relaxed", children: "Disclaimer: LifeSim AI is an educational simulator, not a medical device. Outputs are projections based on user-provided lifestyle inputs and simplified risk weights. Consult a licensed clinician for medical advice or diagnosis." })] }) }));
+}
